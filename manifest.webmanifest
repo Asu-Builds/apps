@@ -1,6 +1,6 @@
 {
-  "name": "Apps von Asu-Builds",
-  "short_name": "Asu Apps",
+  "name": "Updately",
+  "short_name": "Updately",
   "description": "Android-Apps von Asu-Builds installieren und aktualisieren",
   "lang": "de",
   "start_url": "./",
