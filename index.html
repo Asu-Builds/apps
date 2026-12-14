@@ -10,7 +10,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-  :root { --p:#0b6b5a; --p2:#d6efe7; --bg:#eef6f2; --tx:#14231e; --mu:#5d6f68; --warn:#fff4d6; --warnb:#e6c35c; }
+  :root { --p:#0b6b5a; --p2:#d6efe7; --bg:#eef6f2; --tx:#14231e; --mu:#5d6f68; --warn:#fff4d6; --warnb:#e6c35c; --up:#c2410c; --up2:#ffedd5; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); font:15px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; color:var(--tx); }
   main { max-width:560px; margin:0 auto; padding-bottom:8px; }
@@ -38,6 +38,21 @@
   .btn { display:inline-block; background:var(--p); color:#fff; text-decoration:none; border-radius:20px; padding:8px 16px; font-weight:600; font-size:14px; white-space:nowrap; }
   .sum { margin-top:6px; font-size:12px; color:var(--mu); }
   code { font-size:11px; word-break:break-all; background:#f3f5f4; padding:2px 4px; border-radius:4px; display:block; margin-top:4px; }
+  .btn.up { background:var(--up); }
+  .btn.ghost { background:#fff; color:var(--p); border:1.5px solid var(--p); padding:6.5px 14px; }
+  button.btn { border:0; font:inherit; font-weight:600; font-size:13px; cursor:pointer; margin:6px 6px 0 0; }
+  button.btn.ghost { border:1.5px solid var(--p); }
+  .link { color:var(--p); text-decoration:underline; cursor:pointer; }
+  .mine { font-size:12px; color:var(--mu); margin-top:6px; }
+  .mine.ok { color:var(--p); }
+  .mine.up { color:var(--up); font-weight:600; }
+  .ask { margin-top:8px; background:var(--bg); border-radius:10px; padding:10px; font-size:13px; }
+  #updates h3, .all { margin:16px 16px 4px; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mu); }
+  #updates h3 { color:var(--up); }
+  .uplist { background:var(--up2); margin:6px 12px; border-radius:14px; padding:1px 0; }
+  .uplist .card { margin:8px; }
+  .vers { font-size:13px; margin-top:4px; }
+  .vers b { color:var(--up); }
   footer { font-size:12px; color:var(--mu); padding:14px 18px 24px; }
 </style>
 </head>
@@ -47,6 +62,7 @@
   <p>Android · zuletzt geändert 14.12.2026</p>
 </div></header>
 <main>
+  <section id="updates" hidden><h3>Updates für dich</h3><div class="uplist"></div></section>
   <details class="hint">
     <summary>So installierst oder aktualisierst du eine App</summary>
     <ol>
@@ -54,95 +70,113 @@
       <li>Beim ersten Mal: Chrome „Unbekannte Apps installieren“ erlauben.</li>
       <li>„App wurde zum Schutz deines Geräts blockiert“: „Weitere Details“ → „Trotzdem installieren“.</li>
       <li>Ein Update installiert sich über die alte Version, die Daten bleiben.</li>
-      <li>Diese Seite als App: im Chrome-Menü „Zum Startbildschirm hinzufügen“.</li>
+      <li>Diese Seite als App: im Chrome-Menü „Installieren“.</li>
+      <li>Die Seite merkt sich, welche Version du hier geladen hast (nur auf diesem Handy).
+        Schon früher installiert? „Ist schon installiert“ tippen.</li>
     </ol>
   </details>
-<article class="card" data-published="1797257566000">
+  <h3 class="all">Alle Apps</h3>
+<article class="card" data-published="1797257566000" data-id="phoetely_send" data-name="Phötely-Send" data-version="1.0.0" data-build="1" data-date="14.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">P</div>
     <div class="t"><h2>Phötely-Send</h2><p>Fotos und Videos vom Handy an Phötely auf dem PC senden</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/phoetely-send-releases/releases/download/v1.0.0/phoetely_send-1.0.0-android-arm64.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/phoetely-send-releases/releases/download/v1.0.0/phoetely_send-1.0.0-android-arm64.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 1.0.0 · 14.12.2026</div>
   <div class="chg"><p>Erste Version: Fotos und Videos vom Handy per QR-Code an Phötely auf dem PC senden, im eigenen WLAN, ohne Cloud.</p></div>
   
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">16 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>03ebf9102ce69d66bfe9f746199041ea1ad44c533c08f9ce7e99fc00a40041c4</code></details>
 </article>
-<article class="card" data-published="1797157136000">
+<article class="card" data-published="1797157136000" data-id="transferly" data-name="Transferly" data-version="0.2.1" data-build="4" data-date="13.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">T</div>
     <div class="t"><h2>Transferly</h2><p>Dateien und Ordner im WLAN zwischen PC und Handy austauschen</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/transferly-releases/releases/download/v0.2.1/transferly-0.2.1-android-arm64.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/transferly-releases/releases/download/v0.2.1/transferly-0.2.1-android-arm64.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 0.2.1 · 13.12.2026</div>
   <div class="chg"><p>Android: Fotos behalten beim Senden ihre Ortsdaten (GPS). Transferly fragt beim ersten Start einmal nach dem Zugriff auf den Standort in Medien; ohne diese Erlaubnis nullte Android die Koordinaten.</p></div>
   
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">17 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>e9f82c2c91640e21388083bb211c4e672bd5a6e9154fe6434f59b7f7f5ef49d5</code></details>
 </article>
-<article class="card" data-published="1796933133000">
+<article class="card" data-published="1796933133000" data-id="obergoms_app" data-name="Obergoms" data-version="1.1.0" data-build="7" data-date="10.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">O</div>
     <div class="t"><h2>Obergoms</h2><p>Infos zur Region Obergoms: Läden, Restaurants, Wetter, Notizen, Kalender</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/obergoms_app-releases/releases/download/v1.1.0/obergoms_app-1.1.0-android-arm64.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/obergoms_app-releases/releases/download/v1.1.0/obergoms_app-1.1.0-android-arm64.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 1.1.0 · 10.12.2026</div>
   <div class="chg"><p>Erste Version über Updately, mit dem gemeinsamen Schlüssel signiert. Bisherige Installationen einmal deinstallieren und neu installieren (lokale Notizen vorher sichern).</p></div>
   
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">21 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>8fd14250c63745d9f2157d765957765bf262c45e0c3915b780c8f9ae285a202e</code></details>
 </article>
-<article class="card" data-published="1796822603000">
+<article class="card" data-published="1796822603000" data-id="zeitly" data-name="Zeitly" data-version="1.0.1" data-build="2" data-date="09.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">Z</div>
     <div class="t"><h2>Zeitly</h2><p>Kalender, Aufgaben und Geburtstage, offline</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/zeitly-releases/releases/download/v1.0.1/zeitly-1.0.1-android-arm64.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/zeitly-releases/releases/download/v1.0.1/zeitly-1.0.1-android-arm64.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 1.0.1 · 09.12.2026</div>
   <div class="chg"><p>Zeitly 1.0.1: erstes Release über Updately, signiert mit dem gemeinsamen Schlüssel.</p></div>
   
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">32 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>84a25dc07906fb83d5e930f7ad456c35208a2037ef9652830d700ca0c19b4cbc</code></details>
 </article>
-<article class="card" data-published="1796816446000">
+<article class="card" data-published="1796816446000" data-id="zuegli" data-name="Zügli" data-version="1.5" data-build="5" data-date="09.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">Z</div>
     <div class="t"><h2>Zügli</h2><p>Lernspiel</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/zuegli-releases/releases/download/v1.5/Zuegli.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/zuegli-releases/releases/download/v1.5/Zuegli.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 1.5 · 09.12.2026</div>
   <div class="chg"><p>Zügli 1.5 vom 09.12.2026.</p></div>
   <details class="more"><summary>Mehr dazu</summary><p>Smartphone: Elternbereich nicht mehr zu breit, Käfer-Knopf weiter von der runden Ecke weg.</p><p>Installieren: auf dem Tablet Zuegli.apk antippen (ab Android 7.0, 64 Bit). Updates installieren sich über die alte Version, der Spielstand bleibt.<br>PC (Linux): Zuegli-linux.x86_64; das installierte Spiel holt es selbst über «Nach Updates suchen» im Elternbereich.<br>PC (Windows, 64 Bit): Zuegli-windows.exe herunterladen und starten, keine Installation nötig. Die Datei ist nicht signiert: beim ersten Start «Weitere Informationen» → «Trotzdem ausführen». Update: neue Datei an die Stelle der alten legen, der Spielstand bleibt.</p><p>---</p><p>Geräusche: Herkunft und Lizenzen</p><p>Echte Aufnahmen von Wikimedia Commons, zugeschnitten, in der Lautstärke angeglichen und<br>ein-/ausgeblendet (32 kHz, mono). Bei CC BY und CC BY-SA ist die Nennung der Urheber Pflicht,<br>bei CC BY-SA gelten Bearbeitungen unter derselben Lizenz.</p><p>| Datei | Verwendung | Original | Urheber | Lizenz |<br>|---|---|---|---|---|<br>| moo.wav | Kuh | [Single Cow Moo.ogg](https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg) | MichaeltheFox8621 | CC BY-SA 4.0 |<br>| steam_whistle.wav | Dampfpfeife bei der Abfahrt | [WWS SteamWhistle.ogg](https://commons.wikimedia.org/wiki/File:WWS_SteamWhistle.ogg) | Work With Sounds / Konrad Gutkowski | CC BY 4.0 |<br>| meow.wav | Katze | [Meow.ogg](https://commons.wikimedia.org/wiki/File:Meow.ogg) | The original uploader was Dcrosby at English Wikipedia. | CC BY-SA 3.0 |<br>| city_obergesteln.wav | Ortsklang Obergesteln (Kuhherde) | [457569 florianreichelt peaceful-sound-of-a-herd-of-cows-in-the-swiss-alps.wav](https://commons.wikimedia.org/wiki/File:457569_florianreichelt_peaceful-sound-of-a-herd-of-cows-in-the-swiss-alps.wav) | florianreichelt | CC0 |<br>| chirp.wav | Vögel fliegen auf | [Bourne woods 2020-05-21 0733.mp3](https://commons.wikimedia.org/wiki/File:Bourne_woods_2020-05-21_0733.mp3) | Robert EA Harvey | CC BY-SA 4.0 |<br>| city_lenzburg.wav | Ortsklang Lenzburg (Posthorn) | [Postbus Posthorn a fis a d - YouTube.ogg](https://commons.wikimedia.org/wiki/File:Postbus_Posthorn_a_fis_a_d_-_YouTube.ogg) | Freund der Berge | CC BY 3.0 |<br>| city_zuerich.wav | Ortsklang Zürich (Kirchenglocken) | [Zürich Kirche Unterdorf Glocken.ogg](https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Kirche_Unterdorf_Glocken.ogg) | PT Official | CC BY-SA 4.0 |<br>| city_luzern.wav | Ortsklang Luzern (Rossini, Wilhelm Tell, Galopp) | [Guillaume Tell - Overture - (Rossini, Gioacchino) by Fritz Reiner (conductor).mp3](https://commons.wikimedia.org/wiki/File:Guillaume_Tell_-_Overture_-_(Rossini,_Gioacchino)_by_Fritz_Reiner_(conductor).mp3) | Fritz Reiner (Dirigent), Chicago Symphony Orchestra | CC BY-SA 4.0 |<br>| city_willisau.wav | Ortsklang Willisau (Tenorsaxofon) | [Embraceable-you-tenor-sax-by-JGrandgagnage.ogg](https://commons.wikimedia.org/wiki/File:Embraceable-you-tenor-sax-by-JGrandgagnage.ogg) | J.G.G. | CC BY-SA 4.0 |<br>| city_basel.wav | Ortsklang Basel (Morgenstreich) | [Morgenstreich an der Basler Fasnacht.flac](https://commons.wikimedia.org/wiki/File:Morgenstreich_an_der_Basler_Fasnacht.flac) | Amada44 | CC BY-SA 3.0 |<br>| city_bern.wav | Ortsklang Bern, Zytglogge: Hahnenschrei | [Medium rooster crowing.ogg](https://commons.wikimedia.org/wiki/File:Medium_rooster_crowing.ogg) | alys | Public domain |<br>| city_bern.wav | Ortsklang Bern, Zytglogge: drei Glockenschläge (Turmuhr St. Georgen, St. Gallen) | [Strike of the hour of St. Georgen church in St. Gallen SG 01.wav](https://commons.wikimedia.org/wiki/File:Strike_of_the_hour_of_St._Georgen_church_in_St._Gallen_SG_01.wav) | Martin Thurnherr | CC BY-SA 4.0 |<br>| cowbell.wav | Kuhglocke einzeln (Kuh am Wegrand antippen), aus einer Herde | [Cowbells on Monte Baldo.ogg](https://commons.wikimedia.org/wiki/File:Cowbells_on_Monte_Baldo.ogg) | Wittylama | CC BY-SA 4.0 |<br>| city_stgallen.wav | Ortsklang St. Gallen (Geläut der Stiftskirche) | [Stiftskirche SG geläut.wav](https://commons.wikimedia.org/wiki/File:Stiftskirche_SG_geläut.wav) | Martin Thurnherr | CC BY-SA 4.0 |<br>| city_chur.wav | Ortsklang Chur (Ländler «Junges Blut», 1913) | [Homokord-15220-19314a-l8n.ogg](https://commons.wikimedia.org/wiki/File:Homokord-15220-19314a-l8n.ogg) | Stalder und Herrmann (1913), digitalisiert von Carl Flisch | Public domain |<br>| city_lausanne.wav | Ortsklang Lausanne (Schiffshorn) | [Cruise ship Albatros ship horn.ogg](https://commons.wikimedia.org/wiki/File:Cruise_ship_Albatros_ship_horn.ogg) | Tvabutzku1234 | CC0 |<br>| city_genf.wav | Ortsklang Genf (Springbrunnen, aufgenommen in Fribourg) | [Sounds of fountain in Fribourg 01.ogg](https://commons.wikimedia.org/wiki/File:Sounds_of_fountain_in_Fribourg_01.ogg) | Martin Thurnherr | CC BY-SA 4.0 |<br>| lens_quack.wav | Ente | [Anas platyrhynchos - Mallard - XC62258.ogg](https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_-_XC62258.ogg) | Jonathon Jongsma | CC BY-SA 3.0 |<br>| lens_horn.wav | Schiffshorn | [Cruise ship Albatros ship horn.ogg](https://commons.wikimedia.org/wiki/File:Cruise_ship_Albatros_ship_horn.ogg) | Tvabutzku1234 | CC0 |<br>| lens_cowbells.wav | Kuhglocken | [Cowbells on Monte Baldo.ogg](https://commons.wikimedia.org/wiki/File:Cowbells_on_Monte_Baldo.ogg) | Wittylama | CC BY-SA 4.0 |<br>| lens_firework.wav | Feuerwerk | [Fireworks piece.ogg](https://commons.wikimedia.org/wiki/File:Fireworks_piece.ogg) | stephan | Public domain |<br>| lens_splash.wav | Platsch | [Bathtub water splashes.ogg](https://commons.wikimedia.org/wiki/File:Bathtub_water_splashes.ogg) | gradha | Public domain |<br>| lens_splash_small.wav | kleiner Platsch | [Emptying syringe in water slow.ogg](https://commons.wikimedia.org/wiki/File:Emptying_syringe_in_water_slow.ogg) | ezwa | Public domain |<br>| page_turn.wav | Umblättern | [Turning a page.ogg](https://commons.wikimedia.org/wiki/File:Turning_a_page.ogg) | planish | Public domain |</p><p>Alle übrigen Geräusche erzeugt scripts/autoload/sfx.gd im Code.</p></details>
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">72 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>29c3270726c67300d70f4d2d1cc8d8e4fab83dd68937bd26b1119be91466d11b</code></details>
 </article>
-<article class="card" data-published="1796809396000">
+<article class="card" data-published="1796809396000" data-id="coachly" data-name="Coachly" data-version="0.3.0" data-build="3" data-date="09.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">C</div>
     <div class="t"><h2>Coachly</h2><p>Training aufzeichnen und tägliche Empfehlung</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/coachly-releases/releases/download/v0.3.0/coachly-0.3.0-android-arm64.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/coachly-releases/releases/download/v0.3.0/coachly-0.3.0-android-arm64.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 0.3.0 · 09.12.2026</div>
   <div class="chg"><p>Coachly 0.3.0</p></div>
   
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">87 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>12e36d22c1167019785bc91221583783ab03ed595add88760b99be96798ea137</code></details>
 </article>
-<article class="card" data-published="1796680824000">
+<article class="card" data-published="1796680824000" data-id="notizly" data-name="Notizly" data-version="2.1.2" data-build="6" data-date="07.12.2026">
   <div class="row">
     <div class="ic" aria-hidden="true">N</div>
     <div class="t"><h2>Notizly</h2><p>Notizen, offline</p></div>
-    <a class="btn" href="https://github.com/Asu-Builds/notizly-releases/releases/download/v2.1.2/notizly-2.1.2-android-arm64.apk" download>Herunterladen</a>
+    <a class="btn dl" href="https://github.com/Asu-Builds/notizly-releases/releases/download/v2.1.2/notizly-2.1.2-android-arm64.apk" download>Herunterladen</a>
   </div>
   <div class="when"><span class="new" hidden>Neu</span>Version 2.1.2 · 07.12.2026</div>
   <div class="chg"><p>Neu mit dem gemeinsamen Asu-Builds-Schlüssel signiert; ab jetzt über Updately aktualisierbar.</p></div>
   
+  <div class="mine" hidden></div>
+  <div class="ask" hidden></div>
   <div class="meta">18 MB</div>
   <details class="sum"><summary>Prüfsumme (SHA-256)</summary><code>8f731e21552157c3ff048606526d94097ef9b2f15036b4ef6780621ebba9a60a</code></details>
 </article>
   <footer>Alle Dateien liegen auf GitHub (Asu-Builds) und sind mit dem Schlüssel von Asu-Builds
-  signiert; die Prüfsummen stammen aus den signierten release.json. Diese Seite sammelt nichts.
+  signiert; die Prüfsummen stammen aus den signierten release.json. Diese Seite sammelt nichts;
+  welche Version du geladen hast, speichert nur dein Browser.
   Erzeugt am 14.12.2026.</footer>
 </main>
 <script>
@@ -155,6 +189,95 @@
     if (parseInt(c.dataset.published, 10) > since) c.querySelector('.new').hidden = false;
   });
   try { localStorage.setItem(key, String(now)); } catch (e) {}
+})();
+// Variante B (PLAN.md Entscheidung 19): gemerkte Version je App, "Updates für dich" zuoberst.
+// Verglichen wird nur die Build-Nummer. Alles bleibt im localStorage dieses Browsers.
+(function () {
+  var KEY = 'asu-apps-installed', st = {};
+  try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  var cards = [].slice.call(document.querySelectorAll('main > .card'));
+  var box = document.getElementById('updates'), list = box.querySelector('.uplist');
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function link(text, fn) { var a = el('a', 'link', text); a.addEventListener('click', fn); return a; }
+  function button(text, cls, fn) {
+    var b = el('button', 'btn' + (cls ? ' ' + cls : ''), text);
+    b.type = 'button'; b.addEventListener('click', fn); return b;
+  }
+  function remember(c, version, build) {
+    st[c.dataset.id] = { version: version, build: build }; save();
+  }
+  function downloaded(c) {
+    remember(c, c.dataset.version, parseInt(c.dataset.build, 10));
+    setTimeout(render, 300);
+  }
+  function ask(c) {
+    var d = c.dataset, a = c.querySelector('.ask');
+    a.textContent = ''; a.hidden = false;
+    a.appendChild(el('div', null, 'Welche Version von ' + d.name + ' ist auf deinem Handy? '
+      + '(In der App unter „Info“ oder in den Android-Einstellungen → Apps → ' + d.name + '.)'));
+    a.appendChild(button(d.version + ' (aktuell)', '', function () {
+      remember(c, d.version, parseInt(d.build, 10)); render(); }));
+    a.appendChild(button('Ältere Version', 'ghost', function () {
+      remember(c, 'ältere Version', 0); render(); }));
+    if (st[d.id]) a.appendChild(button('Nicht installiert', 'ghost', function () {
+      delete st[d.id]; save(); render(); }));
+    a.appendChild(button('Abbrechen', 'ghost', render));
+  }
+  function upCard(c, mine) {
+    var d = c.dataset, u = el('div', 'card'), row = el('div', 'row'), t = el('div', 't');
+    row.appendChild(el('div', 'ic', c.querySelector('.ic').textContent));
+    t.appendChild(el('h2', null, d.name));
+    var v = el('div', 'vers');
+    v.appendChild(document.createTextNode(mine.version + ' → '));
+    v.appendChild(el('b', null, d.version));
+    v.appendChild(document.createTextNode(' · ' + d.date));
+    t.appendChild(v); row.appendChild(t);
+    var b = el('a', 'btn up', 'Aktualisieren');
+    b.href = c.querySelector('.dl').href;
+    b.addEventListener('click', function () { downloaded(c); });
+    row.appendChild(b); u.appendChild(row);
+    var chg = c.querySelector('.chg');
+    if (chg) u.appendChild(chg.cloneNode(true));
+    return u;
+  }
+  function render() {
+    list.textContent = '';
+    var n = 0;
+    cards.forEach(function (c) {
+      var d = c.dataset, mine = st[d.id], btn = c.querySelector('.dl'), line = c.querySelector('.mine');
+      var a = c.querySelector('.ask'); a.hidden = true; a.textContent = '';
+      line.textContent = ''; line.hidden = false; line.className = 'mine';
+      btn.className = 'btn dl'; btn.textContent = 'Herunterladen';
+      if (!mine) {
+        line.appendChild(document.createTextNode('Noch nicht über diese Seite geladen · '));
+        line.appendChild(link('Ist schon installiert', function () { ask(c); }));
+        return;
+      }
+      if (mine.build >= parseInt(d.build, 10)) {
+        line.className = 'mine ok';
+        line.appendChild(document.createTextNode('Bei dir: ' + mine.version + ' ✓ aktuell · '));
+        btn.className = 'btn ghost dl'; btn.textContent = 'Nochmals laden';
+      } else {
+        line.className = 'mine up';
+        line.appendChild(document.createTextNode('Bei dir: ' + mine.version + ' · Update verfügbar · '));
+        btn.className = 'btn up dl'; btn.textContent = 'Aktualisieren';
+        list.appendChild(upCard(c, mine)); n++;
+      }
+      line.appendChild(link('ändern', function () { ask(c); }));
+    });
+    box.hidden = n === 0;
+    box.querySelector('h3').textContent = 'Updates für dich (' + n + ')';
+  }
+  cards.forEach(function (c) {
+    c.querySelector('.dl').addEventListener('click', function () { downloaded(c); });
+  });
+  render();
 })();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
