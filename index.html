@@ -25,6 +25,8 @@
   .card { background:#fff; margin:10px 12px; border-radius:14px; padding:14px; box-shadow:0 1px 3px #0001; }
   .row { display:flex; gap:12px; align-items:center; }
   .ic { width:44px; height:44px; border-radius:12px; background:var(--p2); color:var(--p); display:grid; place-items:center; font-weight:700; font-size:19px; flex:none; }
+  .ic img { width:44px; height:44px; border-radius:12px; display:block; }
+  .ic:has(img) { background:none; }
   .t { flex:1; min-width:0; }
   .t h2 { margin:0; font-size:16px; }
   .t p { margin:1px 0 0; color:var(--mu); font-size:13px; }
@@ -78,7 +80,7 @@
   <h3 class="all">Alle Apps</h3>
 <article class="card" data-published="1797267295000" data-id="phoetely_send" data-name="Phötely-Send" data-version="1.0.1" data-build="2" data-date="14.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">P</div>
+    <div class="ic" aria-hidden="true"><img src="icons/phoetely_send.png" alt=""></div>
     <div class="t"><h2>Phötely-Send</h2><p>Fotos und Videos vom Handy an Phötely auf dem PC senden</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/phoetely-send-releases/releases/download/v1.0.1/phoetely_send-1.0.1-android-arm64.apk" download>Herunterladen</a>
   </div>
@@ -92,7 +94,7 @@
 </article>
 <article class="card" data-published="1797157136000" data-id="transferly" data-name="Transferly" data-version="0.2.1" data-build="4" data-date="13.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">T</div>
+    <div class="ic" aria-hidden="true"><img src="icons/transferly.png" alt=""></div>
     <div class="t"><h2>Transferly</h2><p>Dateien und Ordner im WLAN zwischen PC und Handy austauschen</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/transferly-releases/releases/download/v0.2.1/transferly-0.2.1-android-arm64.apk" download>Herunterladen</a>
   </div>
@@ -106,7 +108,7 @@
 </article>
 <article class="card" data-published="1796933133000" data-id="obergoms_app" data-name="Obergoms" data-version="1.1.0" data-build="7" data-date="10.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">O</div>
+    <div class="ic" aria-hidden="true"><img src="icons/obergoms_app.png" alt=""></div>
     <div class="t"><h2>Obergoms</h2><p>Infos zur Region Obergoms: Läden, Restaurants, Wetter, Notizen, Kalender</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/obergoms_app-releases/releases/download/v1.1.0/obergoms_app-1.1.0-android-arm64.apk" download>Herunterladen</a>
   </div>
@@ -120,7 +122,7 @@
 </article>
 <article class="card" data-published="1796822603000" data-id="zeitly" data-name="Zeitly" data-version="1.0.1" data-build="2" data-date="09.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">Z</div>
+    <div class="ic" aria-hidden="true"><img src="icons/zeitly.png" alt=""></div>
     <div class="t"><h2>Zeitly</h2><p>Kalender, Aufgaben und Geburtstage, offline</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/zeitly-releases/releases/download/v1.0.1/zeitly-1.0.1-android-arm64.apk" download>Herunterladen</a>
   </div>
@@ -134,7 +136,7 @@
 </article>
 <article class="card" data-published="1796816446000" data-id="zuegli" data-name="Zügli" data-version="1.5" data-build="5" data-date="09.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">Z</div>
+    <div class="ic" aria-hidden="true"><img src="icons/zuegli.png" alt=""></div>
     <div class="t"><h2>Zügli</h2><p>Lernspiel</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/zuegli-releases/releases/download/v1.5/Zuegli.apk" download>Herunterladen</a>
   </div>
@@ -148,7 +150,7 @@
 </article>
 <article class="card" data-published="1796809396000" data-id="coachly" data-name="Coachly" data-version="0.3.0" data-build="3" data-date="09.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">C</div>
+    <div class="ic" aria-hidden="true"><img src="icons/coachly.png" alt=""></div>
     <div class="t"><h2>Coachly</h2><p>Training aufzeichnen und tägliche Empfehlung</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/coachly-releases/releases/download/v0.3.0/coachly-0.3.0-android-arm64.apk" download>Herunterladen</a>
   </div>
@@ -162,7 +164,7 @@
 </article>
 <article class="card" data-published="1796680824000" data-id="notizly" data-name="Notizly" data-version="2.1.2" data-build="6" data-date="07.12.2026">
   <div class="row">
-    <div class="ic" aria-hidden="true">N</div>
+    <div class="ic" aria-hidden="true"><img src="icons/notizly.png" alt=""></div>
     <div class="t"><h2>Notizly</h2><p>Notizen, offline</p></div>
     <a class="btn dl" href="https://github.com/Asu-Builds/notizly-releases/releases/download/v2.1.2/notizly-2.1.2-android-arm64.apk" download>Herunterladen</a>
   </div>
@@ -231,7 +233,7 @@
   }
   function upCard(c, mine) {
     var d = c.dataset, u = el('div', 'card'), row = el('div', 'row'), t = el('div', 't');
-    row.appendChild(el('div', 'ic', c.querySelector('.ic').textContent));
+    row.appendChild(c.querySelector('.ic').cloneNode(true));
     t.appendChild(el('h2', null, d.name));
     var v = el('div', 'vers');
     v.appendChild(document.createTextNode(mine.version + ' → '));
