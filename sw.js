@@ -1,4 +1,4 @@
-const CACHE = 'asu-apps-1798015672771';
+const CACHE = 'asu-apps-1798098052229';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
